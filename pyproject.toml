@@ -1,0 +1,10 @@
+[project]
+name = "audio-to-text"
+version = "1.0.0"
+description = "High-accuracy audio transcription using OpenAI Whisper"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
