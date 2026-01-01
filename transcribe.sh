@@ -8,6 +8,9 @@ cd "$SCRIPT_DIR"
 # Activate virtual environment
 if [ -f "venv/bin/activate" ]; then
     source venv/bin/activate
+    
+    # Fix for cuDNN/CUDA libraries installed via pip
+    export LD_LIBRARY_PATH=$(find venv/lib/python*/site-packages/nvidia -name "lib" -type d 2>/dev/null | paste -sd ":" -):$LD_LIBRARY_PATH
 else
     echo "❌ Virtual environment not found. Run: python -m venv venv && pip install -r requirements.txt"
     exit 1

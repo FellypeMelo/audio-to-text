@@ -48,8 +48,9 @@ htmlcov/
 input/*
 !input/.gitkeep
 
-# Output files (transcriptions)
-output/
+# Output folder - keep folder, ignore contents
+output/*
+!output/.gitkeep
 *.srt
 *.json
 transcripts/
